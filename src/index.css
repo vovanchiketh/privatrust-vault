@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern Tech DAO Reputation System Design System 
+All colors MUST be HSL for proper theming.
+*/
+
+@layer base {
+  :root {
+    /* Base backgrounds - modern dark tech */
+    --background: 222 47% 11%;
+    --foreground: 213 31% 91%;
+
+    /* Card styling - sleek modern cards */
+    --card: 222 47% 13%;
+    --card-foreground: 213 31% 91%;
+
+    /* Popover styling */
+    --popover: 222 47% 11%;
+    --popover-foreground: 213 31% 91%;
+
+    /* Primary - tech cyan/blue */
+    --primary: 199 89% 48%;
+    --primary-foreground: 222 47% 11%;
+
+    /* Secondary - teal accent */
+    --secondary: 173 80% 40%;
+    --secondary-foreground: 222 47% 11%;
+
+    /* Muted tones */
+    --muted: 222 47% 16%;
+    --muted-foreground: 213 31% 70%;
+
+    /* Accent - electric blue */
+    --accent: 212 100% 47%;
+    --accent-foreground: 213 31% 91%;
+
+    /* Destructive - modern red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 213 31% 91%;
+
+    /* Borders and inputs */
+    --border: 222 47% 20%;
+    --input: 222 47% 18%;
+    --ring: 199 89% 48%;
+
+    --radius: 0.5rem;
+
+    /* Modern tech specific colors */
+    --tech-glow: 199 89% 65%;
+    --cyber-cyan: 199 89% 55%;
+    --tech-teal: 173 80% 45%;
+    --electric-blue: 212 100% 60%;
+    
+    /* Gradients */
+    --gradient-tech: linear-gradient(135deg, hsl(199 89% 48%) 0%, hsl(212 100% 47%) 50%, hsl(173 80% 40%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(222 47% 13%) 0%, hsl(222 47% 11%) 100%);
+    --gradient-glow: radial-gradient(circle, hsl(var(--tech-glow) / 0.2) 0%, transparent 70%);
+    
+    /* Shadows and effects */
+    --shadow-tech: 0 10px 30px -10px hsl(199 89% 48% / 0.3);
+    --shadow-glow: 0 0 20px hsl(var(--tech-glow) / 0.5);
+    --shadow-deep: 0 25px 50px -12px hsl(222 47% 5% / 0.8);
+    
+    /* Animation timing */
+    --transition-tech: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Sidebar theming */
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 213 31% 85%;
+    --sidebar-primary: 199 89% 48%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 222 47% 16%;
+    --sidebar-accent-foreground: 213 31% 85%;
+    --sidebar-border: 222 47% 20%;
+    --sidebar-ring: 199 89% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background: var(--gradient-dark);
+    min-height: 100vh;
+  }
+  
+  /* Modern tech typography */
+  .text-primary {
+    color: hsl(var(--primary));
+  }
+  
+  .glow-effect {
+    filter: drop-shadow(0 0 10px hsl(var(--tech-glow) / 0.6));
+  }
+  
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--tech-glow));
+  }
+}
